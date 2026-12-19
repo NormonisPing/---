@@ -1,4 +1,4 @@
-name: Build HonorMidiProbe APK
+name: Build HonorPianoV2 APK
 
 on:
   push:
@@ -29,5 +29,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: honor-midiprobe-apk
+          name: honor-piano-v2-apk
           path: app/build/outputs/apk/debug/app-debug.apk
