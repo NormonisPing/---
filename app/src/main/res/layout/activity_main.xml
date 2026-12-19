@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0F19"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="荣耀大屏钢琴课堂 V1.1 · 88键全键盘 + 教学手形"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_remote_tip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="手机浏览器打开 http://获取中:8899 可点歌/上传MIDI"
+                android:textColor="#FFD166"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_tab_classic"
+            android:layout_width="175dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="经典名曲 (100首)"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btn_tab_douyin"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="流行热曲 (100首)"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btn_tab_custom"
+            android:layout_width="140dp"
+            android:layout_height="48dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="自传曲谱"
+            android:textColor="#7DD3FC"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_list_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="10dp"
+        android:text="遥控器上下键移动高亮金框 · 确定键进入 · 88键完整键盘 + 左右手虚拟教学手形(1~5指)"
+        android:textColor="#94A3B8"
+        android:textSize="14sp" />
+
+    <ListView
+        android:id="@+id/lv_songs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:choiceMode="singleChoice"
+        android:divider="#0B0F19"
+        android:dividerHeight="8dp"
+        android:drawSelectorOnTop="true"
+        android:listSelector="@drawable/tv_row_bg" />
+</LinearLayout>

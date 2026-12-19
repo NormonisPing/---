@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080B12"
+    android:orientation="vertical">
+
+    <!-- 顶部控制栏：等弹模式 + MIDI 状态 + 键盘/手形/速度 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#111827"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingTop="7dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="7dp">
+
+        <TextView
+            android:id="@+id/tv_song_info"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="曲名"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_wait_mode"
+            android:layout_width="104dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="模式: 等弹"
+            android:textColor="#4ADE80"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_midi_perm"
+            android:layout_width="112dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="MIDI: 未连"
+            android:textColor="#FBBF24"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_play_pause"
+            android:layout_width="86dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="暂停/继续"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_speed"
+            android:layout_width="96dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="速度: 1.0x"
+            android:textColor="#FFD166"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_hand"
+            android:layout_width="98dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="声部: 仅右手"
+            android:textColor="#7DD3FC"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_hands_overlay"
+            android:layout_width="92dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="手形: 开"
+            android:textColor="#A7F3D0"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_zoom"
+            android:layout_width="92dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="键盘: 88键"
+            android:textColor="#F472B6"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_back_list"
+            android:layout_width="76dp"
+            android:layout_height="38dp"
+            android:background="@drawable/tv_btn_bg"
+            android:focusable="true"
+            android:text="返回"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 实时判定 HUD（连击 / 准确率 / 延迟 / 提示） -->
+    <TextView
+        android:id="@+id/tv_hud"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0D1320"
+        android:paddingStart="16dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="4dp"
+        android:text="等弹模式：等待 USB-MIDI 接入 · 命中 0 | 连击 0 | 准确率 100%"
+        android:textColor="#93C5FD"
+        android:textSize="13sp" />
+
+    <com.example.honorpiano.PianoWaterfallView
+        android:id="@+id/waterfall_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>
